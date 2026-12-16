@@ -1,0 +1,43 @@
+test_approval_requires_checkpoint (test_identityproof.IdentityProofTests.test_approval_requires_checkpoint) ... ok
+test_attestation_expiry (test_identityproof.IdentityProofTests.test_attestation_expiry) ... ok
+test_attestation_invalidated_by_stop (test_identityproof.IdentityProofTests.test_attestation_invalidated_by_stop) ... ok
+test_attestation_tamper_blocked (test_identityproof.IdentityProofTests.test_attestation_tamper_blocked) ... ok
+test_audit_chain_and_tamper_detection (test_identityproof.IdentityProofTests.test_audit_chain_and_tamper_detection) ... ok
+test_capability_attestation_valid (test_identityproof.IdentityProofTests.test_capability_attestation_valid) ... ok
+test_capability_escalation_blocked (test_identityproof.IdentityProofTests.test_capability_escalation_blocked) ... ok
+test_challenge_expiry (test_identityproof.IdentityProofTests.test_challenge_expiry) ... ok
+test_challenge_nonce_replay_blocked (test_identityproof.IdentityProofTests.test_challenge_nonce_replay_blocked) ... ok
+test_challenge_response_authenticates (test_identityproof.IdentityProofTests.test_challenge_response_authenticates) ... ok
+test_cli_status_and_chain (test_identityproof.IdentityProofTests.test_cli_status_and_chain) ... ok
+test_credential_expiry (test_identityproof.IdentityProofTests.test_credential_expiry) ... ok
+test_digest_bound_checkpoint_and_approval (test_identityproof.IdentityProofTests.test_digest_bound_checkpoint_and_approval) ... ok
+test_duplicate_key_id_conflict (test_identityproof.IdentityProofTests.test_duplicate_key_id_conflict) ... ok
+test_enrollment_challenge_expiry (test_identityproof.IdentityProofTests.test_enrollment_challenge_expiry) ... ok
+test_enrollment_challenge_replay_blocked (test_identityproof.IdentityProofTests.test_enrollment_challenge_replay_blocked) ... ok
+test_enrollment_proof_and_identity_record (test_identityproof.IdentityProofTests.test_enrollment_proof_and_identity_record) ... ok
+test_evidence_bundle_digest_verifies_and_tamper_fails (test_identityproof.IdentityProofTests.test_evidence_bundle_digest_verifies_and_tamper_fails) ... ok
+test_evidence_does_not_disclose_pending_nonces (test_identityproof.IdentityProofTests.test_evidence_does_not_disclose_pending_nonces) ... ok
+test_evidence_redaction (test_identityproof.IdentityProofTests.test_evidence_redaction) ... ok
+test_fixture_hmac_not_production_signature (test_identityproof.IdentityProofTests.test_fixture_hmac_not_production_signature) ... ok
+test_fuzz_malformed_role_and_proof (test_identityproof.IdentityProofTests.test_fuzz_malformed_role_and_proof) ... ok
+test_hash_chain_reorder_detected (test_identityproof.IdentityProofTests.test_hash_chain_reorder_detected) ... ok
+test_impersonation_wrong_key_blocked (test_identityproof.IdentityProofTests.test_impersonation_wrong_key_blocked) ... ok
+test_impersonation_wrong_seat_role_blocked (test_identityproof.IdentityProofTests.test_impersonation_wrong_seat_role_blocked) ... ok
+test_invalid_enrollment_proof_blocked (test_identityproof.IdentityProofTests.test_invalid_enrollment_proof_blocked) ... ok
+test_no_network_or_phone_mutation_imports (test_identityproof.IdentityProofTests.test_no_network_or_phone_mutation_imports) ... ok
+test_only_david_approval (test_identityproof.IdentityProofTests.test_only_david_approval) ... ok
+test_only_muse_checkpoint (test_identityproof.IdentityProofTests.test_only_muse_checkpoint) ... ok
+test_resume_only_david_and_new_session (test_identityproof.IdentityProofTests.test_resume_only_david_and_new_session) ... ok
+test_revoked_identity_blocked (test_identityproof.IdentityProofTests.test_revoked_identity_blocked) ... ok
+test_revoked_key_blocked (test_identityproof.IdentityProofTests.test_revoked_key_blocked) ... ok
+test_role_escalation_rejected_for_known_seat (test_identityproof.IdentityProofTests.test_role_escalation_rejected_for_known_seat) ... ok
+test_rotation_revokes_old_and_accepts_new (test_identityproof.IdentityProofTests.test_rotation_revokes_old_and_accepts_new) ... ok
+test_rotation_wrong_actor_blocked (test_identityproof.IdentityProofTests.test_rotation_wrong_actor_blocked) ... ok
+test_stop_authority_and_generation (test_identityproof.IdentityProofTests.test_stop_authority_and_generation) ... ok
+test_stop_blocks_new_challenge_and_auth (test_identityproof.IdentityProofTests.test_stop_blocks_new_challenge_and_auth) ... ok
+test_stop_invalidates_outstanding_nonce (test_identityproof.IdentityProofTests.test_stop_invalidates_outstanding_nonce) ... ok
+
+----------------------------------------------------------------------
+Ran 38 tests in 0.294s
+
+OK

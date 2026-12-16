@@ -1,0 +1,8 @@
+{
+  "david": ["owner", "approve", "stop", "resume", "enroll", "revoke", "rotate"],
+  "muse": ["checkpoint", "review", "stop", "enroll", "revoke"],
+  "chatgpt-penguin": ["build", "test", "analysis", "audit"],
+  "copilot": ["review", "test", "audit"],
+  "termux-shizuku": ["device-local", "adb-local"],
+  "bridge-watcher": ["transport-monitor"]
+}
